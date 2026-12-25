@@ -1,0 +1,11 @@
+{% extends 'blogs/base.html' %}
+{% block title %}归档{% endblock %}
+{% block content %}
+<section class="narrow archive">
+  <p class="eyebrow">ARCHIVE</p><h1>文章归档</h1>
+  {% for post in posts %}
+    {% ifchanged post.date_added|date:"Y-m" %}<h2>{{ post.date_added|date:"Y 年 n 月" }}</h2>{% endifchanged %}
+    <a class="row" href="{{ post.get_absolute_url }}"><time datetime="{{ post.date_added|date:'c' }}">{{ post.date_added|date:"m/d" }}</time><strong>{{ post.title }}</strong><span>{{ post.owner.username }}</span></a>
+  {% empty %}<p>还没有文章。</p>{% endfor %}
+</section>
+{% endblock %}

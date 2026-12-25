@@ -1,0 +1,32 @@
+{% extends 'blogs/base.html' %}
+{% load static %}
+{% block content %}
+<section class="hero">
+  <img class="coast" alt="" src="{% static 'blogs/coast.svg' %}">
+  <div class="bio">
+    <p class="eyebrow">TIDE NOTES <span></span> 个人博客</p>
+    <h1>{{ profile.name }}</h1>
+    <p class="intro">{{ profile.intro }}</p>
+    <p class="interests"><span>Python 笔记</span><span>生活随笔</span></p>
+    {% if profile.location %}<p class="location">{% include 'blogs/icon.html' with i='pin' %}{{ profile.location }}</p>{% endif %}
+  </div>
+</section>
+<section aria-labelledby="all-posts" class="feed">
+  <div class="section-title"><h2 id="all-posts">全部文章 <small>{{ posts|length }} 篇</small></h2><span>按发布时间倒序</span></div>
+  {% for post in posts %}
+    <article class="entry">
+      <a class="story" href="{{ post.get_absolute_url }}">
+        {% include 'blogs/thumbnail.html' %}
+        <div class="summary">
+          {% include 'blogs/meta.html' %}
+          <h3>{{ post.title }}</h3>
+          <p>{{ post.text|truncatechars:86 }}</p>
+        </div>
+        <span class="arrow">{% include 'blogs/icon.html' with i='next' %}</span>
+      </a>
+    </article>
+  {% empty %}
+    <p class="empty">还没有文章。<a href="{% url 'blogs:new_post' %}">写下第一篇</a></p>
+  {% endfor %}
+</section>
+{% endblock %}

@@ -1,0 +1,12 @@
+{% extends 'blogs/base.html' %}
+{% block title %}无权编辑{% endblock %}
+{% block content %}
+<section class="panel forbidden">
+  <div class="badge">{% include 'blogs/icon.html' with i='lock' %}</div>
+  <p class="eyebrow">HTTP 403</p>
+  <h1>只有作者可以编辑这篇文章</h1>
+  <p>你当前登录的账号是 <strong>{{ user.username }}</strong>。<br>《{{ post.title }}》的作者是 <strong>{{ post.owner.username }}</strong>。</p>
+  <p class="muted">文章内容没有改变，你仍然可以阅读全文。</p>
+  <div class="actions"><a class="btn" href="{{ post.get_absolute_url }}">返回文章</a><a href="{% url 'blogs:home' %}">回到首页</a></div>
+</section>
+{% endblock %}

@@ -1,0 +1,33 @@
+{% load static %}
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{% block title %}{{ profile.name }}的个人博客{% endblock %} · 潮汐手记</title>
+  <link rel="icon" href="{% static 'blogs/mark.svg' %}" type="image/svg+xml">
+  <link rel="stylesheet" href="{% static 'blogs/site.css' %}">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="brand" href="{% url 'blogs:home' %}"><img width="42" height="42" src="{% static 'blogs/mark.svg' %}" alt="">潮汐手记</a>
+      <nav aria-label="主导航">
+        <a href="{% url 'blogs:home' %}" {% if request.resolver_match.url_name == 'home' %}aria-current="page"{% endif %}>首页</a>
+        <a href="{% url 'blogs:archive' %}" {% if request.resolver_match.url_name == 'archive' %}aria-current="page"{% endif %}>归档</a>
+      </nav>
+      <div class="account">
+        {% if user.is_authenticated %}
+          <span class="name">{{ user.username }}</span>
+          <form method="post" action="{% url 'logout' %}">{% csrf_token %}<button class="plain">退出</button></form>
+          <a class="btn" href="{% url 'blogs:new_post' %}">{% include 'blogs/icon.html' with i='edit' %}写文章</a>
+        {% else %}
+          <a class="btn line" href="{% url 'login' %}">{% include 'blogs/icon.html' with i='user' %}登录</a>
+        {% endif %}
+      </div>
+    </div>
+  </header>
+  <main class="wrap">{% block content %}{% endblock %}</main>
+  <footer class="wrap"><span>© {% now 'Y' %} {{ profile.name }} · 潮汐手记</span><span>用 Django 构建</span></footer>
+</body>
+</html>

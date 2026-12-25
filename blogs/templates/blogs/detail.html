@@ -1,0 +1,14 @@
+{% extends 'blogs/base.html' %}
+{% block title %}{{ post.title }}{% endblock %}
+{% block content %}
+<article class="narrow reading">
+  <div class="tools">
+    <a class="back" href="{% url 'blogs:home' %}">{% include 'blogs/icon.html' with i='back' %}全部文章</a>
+    {% if user.pk == post.owner_id %}<a class="btn line" href="{% url 'blogs:edit_post' post.pk %}">{% include 'blogs/icon.html' with i='edit' %}编辑文章</a>{% endif %}
+  </div>
+  {% for message in messages %}<p class="success" role="status">{% include 'blogs/icon.html' with i='check' %}{{ message }}</p>{% endfor %}
+  <h1>{{ post.title }}</h1>
+  {% include 'blogs/meta.html' %}
+  <div class="body-copy">{{ post.text|linebreaks }}</div>
+</article>
+{% endblock %}

@@ -1,0 +1,8 @@
+{% load static %}
+{% if 'Python' in post.title or '代码' in post.title or '编程' in post.title %}
+  <img class="thumb" alt="" src="{% static 'blogs/desk.svg' %}">
+{% elif '日落' in post.title or '黄昏' in post.title %}
+  <img class="thumb" alt="" src="{% static 'blogs/sunset.svg' %}">
+{% else %}
+  <img class="thumb" alt="" src="{% static 'blogs/pier.svg' %}">
+{% endif %}

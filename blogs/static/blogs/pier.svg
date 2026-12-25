@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 210">
+<defs><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".68" numOctaves="3" stitchTiles="stitch"/></filter></defs>
+<rect width="360" height="210" fill="#a4d7d4"/>
+<path d="M-20 69q16-14 50-11Q60 18 96 54q35-3 56 15M211 48q12-12 34-9 25-28 57 0 21-3 34 9" fill="#fef6da"/>
+<path d="M0 108l60-13 45 6 49-22 47 8 40-14 36 9 83-14v53H0" fill="#629c9c"/>
+<path d="M0 112l80-11 68 9 74-17 76 10 62-19v41H0" fill="#257773"/>
+<path d="M0 115h360v95H0" fill="#66b5b5"/>
+<path d="M0 140h90m44-9h50m-110 27h71m72 12h47m-62 19h118m-88-67h80" stroke="#b3e3d2" stroke-width="3"/>
+<path d="M0 195q85-35 112-50t94-24l31 1q-90 16-38 40l80 48H0" fill="#f5d3a1"/>
+<path d="M68 207q66-45 60-55t55-26M153 210q-46-56 4-74" stroke="#d2ae7d" stroke-width="2" fill="none"/>
+<path d="M0 209l65-28 20 1 32-28 15 1 20-21 32-4" stroke="#f9efd4" stroke-width="5" fill="none"/>
+<path d="M241 210q-24-32 25-44 7-36 49-20 36-41 59-4v68" fill="#377966"/>
+<path d="M301 196Q321 87 279 44" stroke="#3c6050" stroke-width="11" fill="none"/>
+<path d="M286 48q-34-49-89-2 42-12 67 4-45-8-64 42 26-24 65-31-40 19-26 56 10-33 44-55 36 10 44 45 8-35-26-54 25-8 59 6-21-35-63-20 4-17 37-30-40-6-48 39" fill="#175b51"/>
+<path d="M260 210q42-42 100-42v42" fill="#175b51"/>
+<rect width="100%" height="100%" opacity=".13" filter="url(#grain)" style="mix-blend-mode:multiply"/></svg>

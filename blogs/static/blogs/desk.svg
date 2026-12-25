@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 210">
+<defs><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".68" numOctaves="3" stitchTiles="stitch"/></filter></defs>
+<rect width="360" height="210" fill="#e9c694"/>
+<path fill="#f9e4ba" d="M0 0h210L55 172H0M360 22L207 168h-99L272 0h88"/>
+<path fill="#be7652" d="M0 147h360v63H0z"/>
+<ellipse cx="171" cy="182" rx="151" ry="11" fill="#925842" opacity=".6"/>
+<rect x="96" y="29" rx="11" width="196" height="141" fill="#184746"/>
+<rect x="106" y="39" rx="4" width="176" height="117" fill="#246064"/>
+<path fill="none" stroke-linecap="round" stroke-width="5" stroke="#e9d59f" d="M128 68h26m14 0h45m-72 31h52m-66 26h27"/>
+<path fill="none" stroke-linecap="round" stroke-width="5" stroke="#99d1b9" d="M141 83h42m11 0h49m-84 31h39m-29 11h49"/>
+<circle cx="119" cy="49" r="3" fill="#f3916c"/><circle cx="129" cy="49" r="3" fill="#ffe099"/>
+<path fill="#d8d7b9" d="M96 164h196l17 14H80z"/><path d="M80 178h229l-8 6H87" fill="#2e5151"/>
+<path d="M47 122Q21 101 18 68q32 10 30 45Q33 66 56 47q13 27 0 62 5-28 32-34-4 27-32 44" fill="#32735e"/>
+<path d="M26 113h49l-8 47H35Z" fill="#cf6947"/><path d="M24 112h53v9H24" fill="#fff1d4"/>
+<path d="M305 148q32-9 30 8t-32 9" fill="none" stroke="#f8e5b6" stroke-width="7"/>
+<rect x="276" y="138" width="44" height="41" rx="9" fill="#fff0cb"/><ellipse cx="298" cy="140" rx="21" ry="5" fill="#754536"/>
+<rect width="100%" height="100%" opacity=".13" filter="url(#grain)" style="mix-blend-mode:multiply"/></svg>
